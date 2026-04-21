@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unicoi State Park & Lodge - MOD Report</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #f4f1ea; /* Earthy, natural paper tone */
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d6d3cb' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        h1, h2, h3, .serif {
+            font-family: 'Merriweather', serif;
+        }
+        .maintenance-alert {
+            animation: pulse-border 2s infinite;
+        }
+        @keyframes pulse-border {
+            0% { border-color: rgba(220, 38, 38, 0.5); }
+            50% { border-color: rgba(220, 38, 38, 1); }
+            100% { border-color: rgba(220, 38, 38, 0.5); }
+        }
+    </style>
+</head>
+<body class="text-stone-800 antialiased p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-2xl rounded-xl overflow-hidden border border-stone-200">
+        
+        <!-- Header Section -->
+        <header class="bg-[#1e3f20] text-white p-6 md:p-8 relative overflow-hidden">
+            <!-- Decorative SVG Pine Trees -->
+            <svg class="absolute bottom-0 right-0 text-[#152e17] w-64 h-64 transform translate-x-10 translate-y-10 opacity-50" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2L1 21h22L12 2zm0 3.8l7.5 13.2H4.5L12 5.8zM11 21v3h2v-3h-2z"/>
+            </svg>
+            
+            <div class="relative z-10 flex flex-col md:flex-row justify-between items-start md:items-center">
+                <div>
+                    <p class="text-sm uppercase tracking-widest text-green-200 font-bold mb-1">Unicoi State Park & Lodge</p>
+                    <h1 class="text-3xl md:text-4xl font-bold">Manager on Duty Report</h1>
+                </div>
+                <div class="mt-4 md:mt-0 flex flex-col gap-2">
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-green-700 text-green-100 border border-green-600 shadow-sm">
+                        <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Radio Received
+                    </span>
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-green-700 text-green-100 border border-green-600 shadow-sm">
+                        <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Depts Notified
+                    </span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Meta Info Section -->
+        <div class="bg-stone-100 border-b border-stone-200 px-6 py-4 flex flex-wrap gap-x-8 gap-y-4 text-sm">
+            <div>
+                <span class="block text-stone-500 uppercase tracking-wider text-xs font-bold">Date</span>
+                <span class="font-semibold text-stone-800 text-lg">04/21/2026</span>
+            </div>
+            <div>
+                <span class="block text-stone-500 uppercase tracking-wider text-xs font-bold">MOD Name</span>
+                <span class="font-semibold text-stone-800 text-lg">JT Coggins</span>
+            </div>
+            <div>
+                <span class="block text-stone-500 uppercase tracking-wider text-xs font-bold">Shift</span>
+                <span class="font-semibold text-stone-800 text-lg">PM</span>
+            </div>
+        </div>
+
+        <div class="p-6 md:p-8 space-y-10">
+            
+            <!-- The Numbers -->
+            <section>
+                <h2 class="text-2xl font-bold text-[#1e3f20] border-b-2 border-stone-200 pb-2 mb-6 flex items-center">
+                    <svg class="w-6 h-6 mr-2 text-stone-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                    The Numbers
+                </h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                    <div class="bg-stone-50 border border-stone-200 rounded-lg p-4 text-center shadow-sm">
+                        <span class="block text-3xl font-bold text-[#2d5a2f]">6</span>
+                        <span class="text-xs text-stone-500 uppercase font-semibold tracking-wider">Lodge Arrivals</span>
+                    </div>
+                    <div class="bg-stone-50 border border-stone-200 rounded-lg p-4 text-center shadow-sm">
+                        <span class="block text-3xl font-bold text-[#2d5a2f]">2</span>
+                        <span class="text-xs text-stone-500 uppercase font-semibold tracking-wider">Cabin Arrivals</span>
+                    </div>
+                    <div class="bg-stone-50 border border-stone-200 rounded-lg p-4 text-center shadow-sm">
+                        <span class="block text-3xl font-bold text-[#2d5a2f]">4</span>
+                        <span class="text-xs text-stone-500 uppercase font-semibold tracking-wider">Campsite Arrivals</span>
+                    </div>
+                    <div class="bg-stone-50 border border-stone-200 rounded-lg p-4 text-center shadow-sm">
+                        <span class="block text-3xl font-bold text-stone-700">12</span>
+                        <span class="text-xs text-stone-500 uppercase font-semibold tracking-wider">Total Arrivals</span>
+                    </div>
+                    <div class="bg-green-50 border border-green-200 rounded-lg p-4 text-center shadow-sm">
+                        <span class="block text-3xl font-bold text-[#1e3f20]">23.8%</span>
+                        <span class="text-xs text-green-700 uppercase font-semibold tracking-wider">Occupancy</span>
+                    </div>
+                    <div class="bg-stone-50 border border-stone-200 rounded-lg p-4 text-center shadow-sm flex flex-col justify-center items-center">
+                        <span class="block text-3xl font-bold text-stone-700">91</span>
+                        <span class="text-xs text-stone-500 uppercase font-semibold tracking-wider">Total Guests</span>
+                        <span class="text-[10px] text-stone-400 mt-1">(89 Adults, 2 Children)</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Front Desk & Bellman -->
+            <section>
+                <h2 class="text-2xl font-bold text-[#1e3f20] border-b-2 border-stone-200 pb-2 mb-6">Front Desk & Bellman Areas</h2>
+                <div class="bg-white border border-stone-200 rounded-lg shadow-sm overflow-hidden">
+                    <table class="w-full text-left border-collapse">
+                        <tbody>
+                            <tr class="border-b border-stone-100">
+                                <th class="py-3 px-4 w-1/3 text-stone-500 bg-stone-50 font-semibold text-sm">Front Desk Staff</th>
+                                <td class="py-3 px-4 text-stone-800 font-medium">Ashley</td>
+                            </tr>
+                            <tr class="border-b border-stone-100">
+                                <th class="py-3 px-4 w-1/3 text-stone-500 bg-stone-50 font-semibold text-sm">Bell/Valet Staff</th>
+                                <td class="py-3 px-4 text-stone-500 italic">N/A</td>
+                            </tr>
+                            <tr>
+                                <th class="py-3 px-4 w-1/3 text-stone-500 bg-stone-50 font-semibold text-sm align-top">Notes</th>
+                                <td class="py-3 px-4 text-stone-800 leading-relaxed">The lobby requires light vacuuming, and the rug needs to be secured/fixed.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Facility Walkthrough -->
+            <section>
+                <h2 class="text-2xl font-bold text-[#1e3f20] border-b-2 border-stone-200 pb-2 mb-6">Facility Walkthrough</h2>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    
+                    <!-- Lobby & Public Areas -->
+                    <div class="bg-stone-50 rounded-lg p-5 border border-stone-200">
+                        <h3 class="text-lg font-bold text-stone-700 uppercase tracking-wide text-sm mb-4 border-b border-stone-200 pb-2">Lobby & Public Areas</h3>
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2 mt-0.5">•</span>
+                                <div><strong>Lobby:</strong> Needs vacuuming; rug needs attention.</div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2 mt-0.5">•</span>
+                                <div><strong>Stairwells:</strong> Generally in good shape but need a light vacuuming.</div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2 mt-0.5">•</span>
+                                <div><strong>Conference Areas:</strong> No groups in-house today.</div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2 mt-0.5">•</span>
+                                <div><strong>Banquets Areas:</strong> Clean.</div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Dining & Tavern -->
+                    <div class="bg-stone-50 rounded-lg p-5 border border-stone-200">
+                        <h3 class="text-lg font-bold text-stone-700 uppercase tracking-wide text-sm mb-4 border-b border-stone-200 pb-2">Dining & Tavern</h3>
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start">
+                                <span class="text-stone-400 mr-2 mt-0.5">ℹ</span>
+                                <div><strong>Dining Room:</strong> Lights are currently off.</div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2 mt-0.5">✓</span>
+                                <div><strong>Smith Creek Tavern:</strong> All lighting is operational and looks good.</div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Restrooms -->
+                    <div class="bg-stone-50 rounded-lg p-5 border border-stone-200">
+                        <h3 class="text-lg font-bold text-stone-700 uppercase tracking-wide text-sm mb-4 border-b border-stone-200 pb-2">Restrooms</h3>
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start">
+                                <span class="text-green-600 mr-2 mt-0.5">✓</span>
+                                <div><strong>Dining Room Restrooms:</strong> Good condition.</div>
+                            </li>
+                            <li class="bg-red-50 border border-red-200 p-3 rounded mt-2 maintenance-alert">
+                                <div class="flex items-center text-red-700 font-bold mb-1">
+                                    <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"></path></svg>
+                                    MAINTENANCE REQUIRED
+                                </div>
+                                <div><strong>Masters Hall / Pre-Function:</strong> The urinal filter needs replacement; it is currently clogging and causing a bad odor in the facility.</div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Corridors & Buildings -->
+                    <div class="bg-stone-50 rounded-lg p-5 border border-stone-200">
+                        <h3 class="text-lg font-bold text-stone-700 uppercase tracking-wide text-sm mb-4 border-b border-stone-200 pb-2">Corridors & Buildings</h3>
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start">
+                                <span class="text-amber-500 mr-2 mt-0.5">⚠</span>
+                                <div><strong>Walk Corridors:</strong> The entryways to Buildings A, B, C, and D all require vacuuming.</div>
+                            </li>
+                            <li class="bg-red-50 border border-red-200 p-3 rounded mt-2 maintenance-alert">
+                                <div class="flex items-center text-red-700 font-bold mb-1">
+                                    <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"></path></svg>
+                                    MAINTENANCE REQUIRED
+                                </div>
+                                <div><strong>Building C:</strong> The AC unit for the C Building common area is making an unusual/loud noise and needs to be inspected.</div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Exterior -->
+                    <div class="bg-stone-50 rounded-lg p-5 border border-stone-200 md:col-span-2">
+                        <h3 class="text-lg font-bold text-stone-700 uppercase tracking-wide text-sm mb-2 border-b border-stone-200 pb-2">Exterior</h3>
+                        <div class="flex items-start text-sm">
+                            <span class="text-green-600 mr-2 mt-0.5">✓</span>
+                            <div><strong>Roads & Parking Lots:</strong> No issues noted; lighting is good.</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MOD Meal Review -->
+            <section>
+                <h2 class="text-2xl font-bold text-[#1e3f20] border-b-2 border-stone-200 pb-2 mb-6">MOD Meal Review</h2>
+                <div class="bg-white border border-stone-200 rounded-lg p-6 shadow-sm flex items-start">
+                    <div class="bg-orange-100 text-orange-600 rounded-full p-3 mr-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-stone-800 text-lg">Trail Mix</h3>
+                        <p class="text-stone-600 mt-1">Did not eat in the restaurant during this shift.</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+        
+        <!-- Footer -->
+        <footer class="bg-stone-100 border-t border-stone-200 p-6 text-center text-sm text-stone-500">
+            Report generated for management review • Unicoi State Park & Lodge
+        </footer>
+    </div>
+
+</body>
+</html>
